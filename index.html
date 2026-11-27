@@ -108,6 +108,8 @@
   .me{display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:14px;align-content:start;padding:12px 16px}
   .me > :not(.pic){grid-column:2;justify-self:start}
   .me > .pic{grid-column:1;grid-row:1 / span 4}
+  .me.nopic{display:block}
+  .e90 .me.nopic .body{display:block}
   .me h3{font-size:1.04rem;margin:2px 0 3px}
   .me p{font-size:.88rem}
   .me .yr{font-size:.9rem}
@@ -344,6 +346,8 @@
       <article class="ev me" data-year="1998"><div class="win"><span>studium.exe</span><i aria-hidden="true">×</i></div>
         <div class="body"><figure class="pic" tabindex="0" role="button" aria-label="Foto vergrößern: Andy mit Freunden in der Studienzeit"><img src="img/Studium.jpg" alt="Andy mit Freunden in der Studienzeit" loading="lazy" onerror="this.remove()"><span>Foto</span></figure>
         <span class="tag">★ Level up</span><h3>Andy startet ins Studium</h3><p>Hörsaal statt Klassenzimmer – und die ersten eigenen Entscheidungen.</p></div></article>
+      <article class="ev me nopic" data-year="1999"><div class="win"><span>augsburg.exe</span><i aria-hidden="true">×</i></div>
+        <div class="body"><span class="tag">★ Level up</span><h3>Umzug nach Augsburg</h3><p>Neue Stadt, eigene Wohnung – das Leben wird selbstständig.</p></div></article>
     </div>
   </div>
 </section>
@@ -358,10 +362,16 @@
         <h3>Y2K – nichts passiert</h3><p>Alle Computer überleben Silvester. Puh.</p></article>
       <article class="ev" data-year="2002"><span class="yr">2002</span>
         <h3>Der Euro ist da</h3><p>Und alle rechnen noch jahrelang in D-Mark um.</p></article>
+      <article class="ev me nopic" data-year="2003"><span class="yr">2003</span><span class="tag">★ Level up</span>
+        <h3>Der erste Job</h3><p>Erstes eigenes Gehalt – und die ersten Meetings.</p></article>
       <article class="ev" data-year="2006"><span class="yr">2006</span>
         <h3>Das Sommermärchen</h3><p>WM im eigenen Land, Fahnen an jedem Auto.</p></article>
       <article class="ev" data-year="2007"><span class="yr">2007</span>
         <h3>Das iPhone wird vorgestellt</h3><p>Seitdem schaut die Welt nach unten.</p></article>
+      <article class="ev me" data-year="2009">
+        <figure class="pic" tabindex="0" role="button" aria-label="Foto vergrößern: Andy und Cecilia frisch verliebt"><img src="img/Verliebt.jpg" alt="Andy und Cecilia frisch verliebt" loading="lazy" onerror="this.remove()"><span>Foto</span></figure>
+        <span class="yr">2009</span><span class="tag">★ Level up</span>
+        <h3>Verliebt in Cecilia</h3><p>Das wichtigste Ereignis des Jahrzehnts.</p></article>
     </div>
   </div>
 </section>
