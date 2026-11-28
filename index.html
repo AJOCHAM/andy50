@@ -261,6 +261,17 @@
   .e90 .me h3{font-size:1.6rem}
   @media (min-width:700px){ .grid10{grid-template-columns:repeat(2,minmax(0,1fr))} .tile.wide{grid-column:1/-1} .tile .ico svg{height:110px} .tile.wide .ico svg{height:56px} }
   .e00 .me .yr{font-size:1.3rem}
+
+  /* Fotos zu Weltereignissen (kleiner als Andys Fotos) */
+  .ico.has-photo{display:none}
+  .evimg{display:block;width:150px;max-width:55%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;margin:4px 0 10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.25);background:#ddd}
+  .e80 .evimg{border:2px solid #00e5ff;border-radius:4px}
+  .e90 .evimg{border-radius:0;border:2px solid;border-color:#404040 #fff #fff #404040;box-shadow:none}
+  .tile .evimg{width:110px;margin:0 0 8px}
+  @media (min-width:700px){ .tile .evimg{width:180px} }
+  .credits{max-width:760px;margin:28px auto 0;font-size:.75rem;line-height:1.5;color:#8d8798;text-align:left}
+  .credits a{color:#b9b4a8}
   /* Lightbox */
   .lightbox{position:fixed;inset:0;z-index:60;background:rgba(5,5,10,.92);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
   .lightbox.open{display:flex}
@@ -321,9 +332,9 @@
         <span class="yr">12. Dez. 1976</span><span class="tag">★ Level up</span>
         <h3>Andy betritt die Bühne</h3><p>Ohne Soundcheck, aber direkt mit voller Lautstärke.</p></article>
       <article class="ev" data-year="1977"><span class="yr">1977</span>
-        <span class="ico" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Raumsonde im All" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="70" cy="46" r="20"/><path d="M58 46h24M70 34v24"/><path d="M90 46h30M120 40v12M50 56l-22 18M28 74l-6-4"/><circle cx="70" cy="46" r="4"/><path d="M18 18h.01M140 22h.01M128 82h.01M30 88h.01M146 64h.01"/></svg></span><h3>Voyager 1 startet ins All</h3><p>Die Sonde fliegt bis heute – nur ein knappes Jahr jünger als Andy.</p></article>
+        <span class="ico has-photo" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Raumsonde im All" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="70" cy="46" r="20"/><path d="M58 46h24M70 34v24"/><path d="M90 46h30M120 40v12M50 56l-22 18M28 74l-6-4"/><circle cx="70" cy="46" r="4"/><path d="M18 18h.01M140 22h.01M128 82h.01M30 88h.01M146 64h.01"/></svg></span><img class="evimg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Titan_3E_Centaur_launches_Voyager_2.jpg/330px-Titan_3E_Centaur_launches_Voyager_2.jpg" alt="Start einer Titan-Centaur-Rakete mit einer Voyager-Sonde 1977" loading="lazy" referrerpolicy="no-referrer" onerror="this.previousElementSibling.classList.remove('has-photo');this.remove()"><h3>Voyager 1 startet ins All</h3><p>Die Sonde fliegt bis heute – nur ein knappes Jahr jünger als Andy.</p></article>
       <article class="ev" data-year="1979"><span class="yr">1979</span>
-        <span class="ico" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Kassettenspieler mit Kopfhörer" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="44" y="36" width="72" height="50" rx="6"/><rect x="54" y="46" width="52" height="22" rx="3"/><circle cx="67" cy="57" r="5"/><circle cx="93" cy="57" r="5"/><path d="M50 36c0-26 60-26 60 0"/><rect x="44" y="28" width="10" height="14" rx="3"/><rect x="106" y="28" width="10" height="14" rx="3"/></svg></span><h3>Der Walkman kommt</h3><p>Musik zum ersten Mal einfach in der Hosentasche.</p></article>
+        <span class="ico has-photo" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Kassettenspieler mit Kopfhörer" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="44" y="36" width="72" height="50" rx="6"/><rect x="54" y="46" width="52" height="22" rx="3"/><circle cx="67" cy="57" r="5"/><circle cx="93" cy="57" r="5"/><path d="M50 36c0-26 60-26 60 0"/><rect x="44" y="28" width="10" height="14" rx="3"/><rect x="106" y="28" width="10" height="14" rx="3"/></svg></span><img class="evimg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/First_Walkman_1979_%2831011124386%29.jpg/330px-First_Walkman_1979_%2831011124386%29.jpg" alt="Der erste Walkman TPS-L2 von 1979" loading="lazy" referrerpolicy="no-referrer" onerror="this.previousElementSibling.classList.remove('has-photo');this.remove()"><h3>Der Walkman kommt</h3><p>Musik zum ersten Mal einfach in der Hosentasche.</p></article>
     </div>
   </div>
 </section>
@@ -345,7 +356,7 @@
       <article class="ev" data-year="1985"><span class="yr">1985</span>
         <span class="ico" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Tennisschläger und Ball" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="62" cy="40" rx="22" ry="28" transform="rotate(-30 62 40)"/><path d="M75 62l26 26"/><path d="M50 22l26 30M44 36l26 14M58 16l10 38"/><circle cx="118" cy="40" r="14"/><path d="M106 33c8 2 14 8 16 18M112 28c6 6 8 14 6 24"/></svg></span><h3>Boris gewinnt Wimbledon</h3><p>Mit 17 – und ganz Deutschland hechtet mit.</p></article>
       <article class="ev" data-year="1989"><span class="yr">1989</span>
-        <span class="ico" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Mauer mit Durchbruch" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 30h46v14H20zM20 44h30v14H20zM20 58h46v14H20zM20 72h30v14H20z"/><path d="M94 30h46v14H94zM110 44h30v14h-30zM94 58h46v14H94zM110 72h30v14h-30z"/><path d="M66 30l8 10-6 8 10 10-4 10 6 18M94 30l-6 12 8 10-8 10 6 8-4 16"/><path d="M80 14v8M70 18l4 6M90 18l-4 6"/></svg></span><h3>Die Mauer fällt</h3><p>Der vielleicht schönste Abend des Jahrzehnts.</p></article>
+        <span class="ico has-photo" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Mauer mit Durchbruch" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 30h46v14H20zM20 44h30v14H20zM20 58h46v14H20zM20 72h30v14H20z"/><path d="M94 30h46v14H94zM110 44h30v14h-30zM94 58h46v14H94zM110 72h30v14h-30z"/><path d="M66 30l8 10-6 8 10 10-4 10 6 18M94 30l-6 12 8 10-8 10 6 8-4 16"/><path d="M80 14v8M70 18l4 6M90 18l-4 6"/></svg></span><img class="evimg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg/330px-West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg" alt="Menschen auf der Mauer am Brandenburger Tor 1989" loading="lazy" referrerpolicy="no-referrer" onerror="this.previousElementSibling.classList.remove('has-photo');this.remove()"><h3>Die Mauer fällt</h3><p>Der vielleicht schönste Abend des Jahrzehnts.</p></article>
     </div>
   </div>
 </section>
@@ -359,7 +370,7 @@
       <article class="ev" data-year="1990"><div class="win"><span>1990.exe</span><i aria-hidden="true">×</i></div>
         <div class="body"><span class="ico" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Fußball und Stern" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="66" cy="54" r="28"/><path d="M66 40l12 9-5 14H59l-5-14z"/><path d="M66 26v14M78 49l14-6M73 63l10 12M59 63l-10 12M54 49l-14-6"/><path d="M118 22l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z"/></svg></span><h3>Weltmeister &amp; Einheit</h3><p>Erst der Titel in Rom, dann die Wiedervereinigung.</p></div></article>
       <article class="ev" data-year="1991"><div class="win"><span>1991.exe</span><i aria-hidden="true">×</i></div>
-        <div class="body"><span class="ico" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Globus mit Netz" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="80" cy="50" r="34"/><ellipse cx="80" cy="50" rx="14" ry="34"/><path d="M46 50h68M52 32h56M52 68h56"/></svg></span><h3>Das World Wide Web geht online</h3><p>Damals noch langsam – heute unverzichtbar.</p></div></article>
+        <div class="body"><span class="ico has-photo" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Globus mit Netz" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="80" cy="50" r="34"/><ellipse cx="80" cy="50" rx="14" ry="34"/><path d="M46 50h68M52 32h56M52 68h56"/></svg></span><img class="evimg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/330px-First_Web_Server.jpg" alt="Der NeXT-Computer, auf dem der erste Webserver lief" loading="lazy" referrerpolicy="no-referrer" onerror="this.previousElementSibling.classList.remove('has-photo');this.remove()"><h3>Das World Wide Web geht online</h3><p>Damals noch langsam – heute unverzichtbar.</p></div></article>
       <article class="ev" data-year="1992"><div class="win"><span>1992.exe</span><i aria-hidden="true">×</i></div>
         <div class="body"><span class="ico" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Sprechblase mit Nachricht" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M34 22h92a8 8 0 0 1 8 8v34a8 8 0 0 1-8 8H72l-18 14v-14H34a8 8 0 0 1-8-8V30a8 8 0 0 1 8-8z"/><path d="M44 40h56M44 52h38"/><path d="M118 38l4 4 4-4M122 34v12"/></svg></span><h3>Die erste SMS</h3><p>Inhalt: „Merry Christmas“. Kurz und knackig.</p></div></article>
       <article class="ev me" data-year="1995"><div class="win"><span>fuehrerschein.exe</span><i aria-hidden="true">×</i></div>
@@ -423,7 +434,7 @@
         <div class="ph">Foto folgt</div><img src="img/Umzug-web.jpg" alt="Schild „Stadt Germering“" loading="lazy" onerror="this.remove()">
         <div class="cap"><span class="tag">★ Level up</span><span class="yr">2017</span><h3>Umzug nach Germering</h3></div></article>
       <article class="tile text t-gold" data-year="2019"><span class="yr">2019</span>
-        <span class="ico" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Leuchtender Ring eines Schwarzen Lochs"><defs><radialGradient id="bh"><stop offset="38%" stop-color="#000"/><stop offset="52%" stop-color="currentColor"/><stop offset="62%" stop-color="currentColor" stop-opacity=".55"/><stop offset="100%" stop-color="currentColor" stop-opacity="0"/></radialGradient></defs><circle cx="80" cy="50" r="46" fill="url(#bh)"/></svg></span><h3>Erstes Foto eines Schwarzen Lochs</h3></article>
+        <span class="ico has-photo" aria-hidden="false"><svg viewBox="0 0 160 100" role="img" aria-label="Leuchtender Ring eines Schwarzen Lochs"><defs><radialGradient id="bh"><stop offset="38%" stop-color="#000"/><stop offset="52%" stop-color="currentColor"/><stop offset="62%" stop-color="currentColor" stop-opacity=".55"/><stop offset="100%" stop-color="currentColor" stop-opacity="0"/></radialGradient></defs><circle cx="80" cy="50" r="46" fill="url(#bh)"/></svg></span><img class="evimg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Black_hole_-_Messier_87.jpg/330px-Black_hole_-_Messier_87.jpg" alt="Das erste Bild eines Schwarzen Lochs in der Galaxie M87" loading="lazy" referrerpolicy="no-referrer" onerror="this.previousElementSibling.classList.remove('has-photo');this.remove()"><h3>Erstes Foto eines Schwarzen Lochs</h3></article>
     </div>
   </div>
 </section>
@@ -489,6 +500,7 @@
 <footer>
   <p class="big">GAME CONTINUES…<br>LEVEL 50</p>
   <p>Ich freu mich auf euch! – Andy</p>
+  <details class="credits"><summary>Bildnachweise</summary><p>Voyager 1 startet ins All: <a href="https://commons.wikimedia.org/wiki/File:Titan_3E_Centaur_launches_Voyager_2.jpg" target="_blank" rel="noopener">Titan 3E Centaur launches Voyager 2.jpg</a> – NASA, gemeinfrei (Public Domain)<br>Der Walkman kommt: <a href="https://commons.wikimedia.org/wiki/File:First_Walkman_1979_%2831011124386%29.jpg" target="_blank" rel="noopener">First Walkman 1979 (31011124386).jpg</a> – Yoshikazu Takada, CC BY 2.0<br>Die Mauer fällt: <a href="https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg" target="_blank" rel="noopener">West and East Germans at the Brandenburg Gate in 1989.jpg</a> – Unbekannt, Reproduktion: Lear 21, Panoramafreiheit, siehe Commons<br>Das World Wide Web geht online: <a href="https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg" target="_blank" rel="noopener">First Web Server.jpg</a> – Coolcaesar, CC BY-SA<br>Erstes Foto eines Schwarzen Lochs: <a href="https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg" target="_blank" rel="noopener">Black hole - Messier 87.jpg</a> – Event Horizon Telescope Collaboration, CC BY 4.0</p></details>
 </footer>
 
 <script>
