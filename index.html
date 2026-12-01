@@ -535,16 +535,20 @@
   }
 
   // Countdown
-  const target = new Date(document.querySelector(".count").dataset.date).getTime();
+  // Countdown bis Samstag, 30.01.2027, 18:00 Uhr (deutsche Zeit)
+  const target = Date.UTC(2027, 0, 30, 17, 0, 0);   // 18:00 MEZ = 17:00 UTC
   const cd = document.getElementById("cd");
+  const pad = n => String(n).padStart(2, "0");
   function tick(){
     let t = Math.max(0, target - Date.now());
+    if (t === 0) { cd.textContent = "Die Party läuft!"; return; }
     const d = Math.floor(t / 864e5); t -= d * 864e5;
     const h = Math.floor(t / 36e5);  t -= h * 36e5;
-    const m = Math.floor(t / 6e4);
-    cd.textContent = d + " Tage " + String(h).padStart(2,"0") + " Std " + String(m).padStart(2,"0") + " Min";
+    const m = Math.floor(t / 6e4);   t -= m * 6e4;
+    const s = Math.floor(t / 1e3);
+    cd.textContent = d + " Tage " + pad(h) + ":" + pad(m) + ":" + pad(s);
   }
-  tick(); setInterval(tick, 30000);
+  tick(); setInterval(tick, 1000);
 
   // Leiste oben: erscheint nach dem Hero, Jahreszahl folgt dem Scrollen
   const bar = document.getElementById("bar"), barYear = document.getElementById("barYear");
